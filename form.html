@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <form action="resume.html" target="_blank" onsubmit="saveData()">
+        <label for="coverphoto">Drop the photo which u wanna display:</label><br>
+        <br>
+        <input type="file" id="coverphoto" name="coverphoto" required>
+        <section>
+            <h3>Enter your Personal Details:</h3>
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="fname" required autofocus><br>
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lname"><br>  
+            <label for="profession">Enter your Profession:</label><br>
+            <input type="text" id="profession" name="profession"> <br>     
+        </section>
+
+        <section>
+            <h3>Enter your contact details:</h3>
+            <label for="phone">Phone number:</label><br>
+            <input type="tel" id="phone" name="phone" required><br>
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email" required><br>
+            <label for="address">Address</label><br>
+            <input type="text" id="address" name="address"><br>
+        </section>
+
+        <h3>Educational Background</h3>
+    <div class="education-section">
+        <input type="text" id="edu" placeholder="Enter education">
+        <input type="date" id="startD"> to 
+        <input type="date" id="endD">
+        <button type="button" onclick="addEducation()">Add</button>
+    </div>
+
+    <ul id="eduL"></ul>
+
+    <h3>Skills</h3>
+    <div class="skill-section">
+        <input type="text" id="skill" placeholder="Enter skill">
+        <button type="button" onclick="addSkill()">Add</button>
+
+    </div>
+        <ul id="skillL"></ul>
+    <h3>Enter your Work Experience</h3>
+    <div class="work-exp">
+        <input type="text" id="work">
+    </div>
+    <button type="submit">Generate Resume</button>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>

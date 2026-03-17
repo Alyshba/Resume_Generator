@@ -1,0 +1,62 @@
+/* Resume container */
+.resume {
+    width: 60%;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Name */
+.resume h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* Profession */
+.resume h3 {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Contact info */
+.resume p {
+    text-align: center;
+    margin: 5px 0;
+}
+
+/* Section headings */
+.resume h2 {
+    color: #007BFF;
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+/* Lists (skills & education) */
+.resume ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* List items */
+.resume li {
+    margin: 5px 0;
+}
+
+/* Work experience text */
+#work {
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* Responsive (mobile) */
+@media (max-width: 768px) {
+    .resume {
+        width: 90%;
+        padding: 15px;
+    }
+}

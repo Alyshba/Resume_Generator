@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="resume">
+    <h1 id="name"></h1>
+    <h3 id="profession"></h3>
+
+    <p id="phone"></p>
+    <p id="email"></p>
+    <p id="address"></p>
+
+    <h2>Education</h2>
+    <ul id="eduL"></ul>
+
+    <h2>Skills</h2>
+    <ul id="skillL"></ul>
+
+    <h2>Work Experience</h2>
+    <p id="work"></p>
+</div>
+
+<script>
+document.getElementById("name").innerText =
+    localStorage.getItem("fname") + " " + localStorage.getItem("lname");
+
+document.getElementById("profession").innerText =
+    localStorage.getItem("profession");
+
+    document.getElementById("phone").innerText =
+    localStorage.getItem("phone");
+
+    document.getElementById("email").innerText =
+    localStorage.getItem("email");
+
+    document.getElementById("address").innerText =
+    localStorage.getItem("address");
+
+    document.getElementById("work").innerText =
+    localStorage.getItem("work");
+
+let skills = JSON.parse(localStorage.getItem("skills")) || [];
+skills.forEach(skill => {
+    let li = document.createElement("li");
+    li.innerText = skill;
+    document.getElementById("skillL").appendChild(li);
+});
+
+
+let education = JSON.parse(localStorage.getItem("educationList")) || [];
+education.forEach(edu => {
+    let li = document.createElement("li");
+    li.innerText = edu;
+    document.getElementById("eduL").appendChild(li);
+});
+</script>
+
+</body>
+</html>
